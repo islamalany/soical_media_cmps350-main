@@ -1,0 +1,152 @@
+.main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 7rem 1.2rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.card {
+  background: #373636;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.cardTitle {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.cardSub {
+  color: #888;
+  font-size: 0.82rem;
+  margin-bottom: 1.2rem;
+}
+
+.overviewGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.overviewItem {
+  flex: 1 1 100px;
+  background: #4c4949d0;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.bigNumber {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.label {
+  display: block;
+  color: #bbb;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+.averagesRow {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.averageBox {
+  flex: 1 1 140px;
+  background: #4c4949d0;
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: #e0e0e0;
+}
+
+.table th {
+  text-align: left;
+  color: #888;
+  font-weight: 600;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid #333;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.table td {
+  padding: 0.6rem 0.6rem;
+  border-bottom: 1px solid #222;
+}
+
+.clickRow {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.clickRow:hover {
+  background: #2a2a2a;
+}
+
+.badge {
+  display: inline-block;
+  background: #373636;
+  color: #fff;
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+
+.monthList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.monthRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid #4c4949d0;
+}
+
+.monthName {
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+.wordCloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  line-height: 1.8;
+}
+
+.word {
+  color: #e0e0e0;
+  background: #2a2a2a;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: default;
+}
+
+.empty {
+  color: #666;
+  font-style: italic;
+  padding: 0.5rem 0;
+}
